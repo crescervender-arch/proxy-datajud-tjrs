@@ -1,0 +1,6 @@
+{
+  "name": "proxy-datajud-tjrs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proxy serverless para a API Pública do Datajud (CNJ) - consulta de processos do TJRS"
+}
